@@ -107,7 +107,7 @@ def family_of(recipe: dict) -> str:
     return next((name for name in _MATCHING if re.search(FAMILIES[name], style)), OTHER_BEER)
 
 # The app's colours: a cool light blue in the light, a deep blue in the dark (docs/colours.md in
-# hoppybrew/hoppybrew).
+# boroylab/hoppybrew).
 STYLE = """
 :root{--bg:#ebf3fa;--text:#0e1a27;--muted:#435669;--line:#c3d5e6;--link:#845c00;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--bg:#0a1420;--text:#f3f8fd;--muted:#a9bdd0;--line:#294660;--link:#ffc933}}
@@ -161,7 +161,7 @@ def _figures(recipe: dict) -> str:
     return " &middot; ".join(parts)
 
 
-RATE_FORM = "https://github.com/hoppybrew/recipes/issues/new?template=rate-recipe.yml"
+RATE_FORM = "https://github.com/boroylab/recipes/issues/new?template=rate-recipe.yml"
 
 
 def _rated(rating: dict) -> str:
@@ -273,7 +273,7 @@ def build_page(recipes: dict, ratings: dict | None = None) -> str:
         f"<p>{len(ordered)} beer and cider recipes, shared by the people who wrote them. Free to brew, "
         "change and pass on if you credit the author.</p>"
         "<p>In HoppyBrew, open Shared Recipes to browse them and copy one to your own recipes. "
-        '<a href="https://github.com/hoppybrew/recipes">How to share yours</a>.</p>'
+        '<a href="https://github.com/boroylab/recipes">How to share yours</a>.</p>'
         + _contents(groups)
         + sections
         + "</body></html>\n"
