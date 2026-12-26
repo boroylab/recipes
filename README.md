@@ -7,7 +7,7 @@ change and pass on, as long as you credit the author.
 
 - **In HoppyBrew:** open **Shared Recipes** in the menu. Search, filter, and
   copy a recipe to your own recipes with one button.
-- **In your browser:** <https://hoppybrew.github.io/recipes/>, grouped by kind.
+- **In your browser:** <https://boroylab.github.io/recipes/>, grouped by kind.
 - **As files:** one file for each recipe in [`recipes/`](recipes).
 
 A recipe marked **Not brewed yet** was written from general brewing knowledge
@@ -27,7 +27,7 @@ ingredients. Your own malt, hops and equipment will move them a little.
    licence box and submit it. You need a GitHub account.
 
 A person reads every recipe before it is added. No HoppyBrew? Use
-[the form](https://github.com/hoppybrew/recipes/issues/new?template=share-recipe.yml)
+[the form](https://github.com/boroylab/recipes/issues/new?template=share-recipe.yml)
 with a recipe written by hand; [docs/format.md](docs/format.md) says how.
 
 What we do not take: recipes that carry a brand name or claim to copy a
@@ -36,7 +36,7 @@ commercial beer, and text copied from a book, a site or a style guideline.
 ## Rate one you brewed
 
 Open the shared recipe in HoppyBrew and choose **Rate it**, or use
-[the form](https://github.com/hoppybrew/recipes/issues/new?template=rate-recipe.yml).
+[the form](https://github.com/boroylab/recipes/issues/new?template=rate-recipe.yml).
 Give it a score from 1 to 5 and, if you like, a note about how it went.
 
 - You need a GitHub account, and your rating is public under its name.
@@ -53,7 +53,7 @@ The **recipes** are under [Creative Commons Attribution 4.0](LICENSE)
 - say so if you changed it.
 
 For example: *Based on "Backyard Pale Ale" by HoppyBrew, CC BY 4.0,
-https://hoppybrew.github.io/recipes/#backyard-pale-ale*
+https://boroylab.github.io/recipes/#backyard-pale-ale*
 
 The **scripts, the workflows and the format's schema** are under the
 [MIT licence](LICENSE-SCRIPTS). They are a few small tools that others may want
@@ -62,7 +62,7 @@ conditions. HoppyBrew itself is a separate project under the AGPL.
 
 ## Removing a recipe
 
-Fill in [the removal form](https://github.com/hoppybrew/recipes/issues/new?template=remove-recipe.yml).
+Fill in [the removal form](https://github.com/boroylab/recipes/issues/new?template=remove-recipe.yml).
 You do not have to be the author.
 
 - **It is yours and you want it gone:** we take it off the site and out of the
@@ -81,4 +81,4 @@ with the credit.
 - Something wrong with a recipe, or with how to share one:
   [CONTRIBUTING.md](CONTRIBUTING.md)
 - Looking after this repository: [docs/maintaining.md](docs/maintaining.md)
-- HoppyBrew itself: <https://github.com/hoppybrew/hoppybrew>
+- HoppyBrew itself: <https://github.com/boroylab/hoppybrew>

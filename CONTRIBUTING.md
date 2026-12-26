@@ -3,7 +3,7 @@
 ## A recipe
 
 The easy way is **Share** in HoppyBrew, or
-[the form](https://github.com/hoppybrew/recipes/issues/new?template=share-recipe.yml).
+[the form](https://github.com/boroylab/recipes/issues/new?template=share-recipe.yml).
 What happens then:
 
 1. A maintainer reads it.
